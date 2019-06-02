@@ -20,6 +20,12 @@
 management.endpoints.web.exposure.include=*
 ```
 
+也可以根据名字单独配置
+```
+management.endpoints.web.exposure.include=health,beans
+```
+
+
 > 参考   
 > http://www.ityouknow.com/springboot/2018/02/06/spring-boot-actuator.html   
 > http://blog.didispace.com/spring-boot-actuator-1/  
